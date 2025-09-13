@@ -1,0 +1,33 @@
+<!-- popup.html - Modern UI for transformed text -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>TextMorph</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="tt-popup" class="tt-popup">
+    <header>
+      <h2>TextMorph</h2>
+    </header>
+    <section>
+      <div id="tt-modes">
+        <button class="tt-mode" data-mode="ELI5">ELI5</button>
+        <button class="tt-mode" data-mode="Gen Z slang">Gen Z</button>
+        <button class="tt-mode" data-mode="Poetic / Humorous">Poetic</button>
+        <button class="tt-mode" data-mode="Bullet point digest">Bullets</button>
+      </div>
+      <div id="tt-loading" class="tt-loading" style="display:none;">Transforming...</div>
+      <pre id="tt-result" class="tt-result"></pre>      
+    </section>
+    <footer>
+      <button id="tt-resummarize">Re-summarize</button>
+      <button id="tt-copy">Copy</button>
+      <button id="tt-summarize-page">Summarize Page</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
