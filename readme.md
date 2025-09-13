@@ -20,18 +20,20 @@
 
 ```
 TextMorph/
-│
-├─ manifest.json          # Browser extension manifest
-├─ build.js               # Build script for packaging
-├─ package.json           # Node.js dependencies and scripts
-├─ .env.example           # Example environment variables
-├─ /src                   # Source code
-│  ├─ /background.js      # Background scripts
-│  ├─ /content.js         # Content scripts
-│  ├─ /popup.html         # Extension popup
-│  ├─ /popup.js           # Popup logic
-│  └─ /styles.css         # Styles for popup and panels
-└─ /icons                 # Extension icons
+├─ manifest.json        # Extension configuration (name, permissions, scripts, etc.)
+├─ background.js        # Service worker handling extension lifecycle and API calls
+├─ contentScript.js     # Injected into web pages to detect and process selected text
+├─ popup.html           # UI panel for choosing modes and interacting with the extension
+├─ popup.json           # Configuration/options for popup modes
+├─ styles.css           # Styling for popup and in-page UI elements
+├─ build.js             # Build script to generate/update config files before packaging
+├─ package.json         # Project metadata and dependencies
+├─ icons/               # Extension icons in multiple sizes
+│  ├─ icon16.png        # 16x16 icon (toolbar, context menu)
+│  ├─ icon32.png        # 32x32 icon
+│  ├─ icon48.png        # 48x48 icon (extension management page)
+│  └─ icon128.png       # 128x128 icon (Chrome Web Store, installation)
+
 ```
 
 ## Setup & Installation
